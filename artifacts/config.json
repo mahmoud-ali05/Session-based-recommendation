@@ -1,0 +1,6 @@
+{
+  "results": "results/results_10pct.json",
+  "gru": "models/gru4rec_10pct.pt",
+  "analysis": "results/analysis_10pct",
+  "num_items": 16918
+}

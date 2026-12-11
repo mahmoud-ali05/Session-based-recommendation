@@ -1,0 +1,27 @@
+# Core data handling
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+pyarrow>=14.0          # fast parquet read/write for processed data
+
+# Sequential pattern mining / association rules
+mlxtend>=0.23          # apriori + association rules
+prefixspan>=0.5.2      # PrefixSpan sequential pattern mining
+
+# Deep learning (GRU4Rec)
+# RTX 50-series GPUs need a CUDA 12.8+ build of PyTorch, so install torch first with
+#   uv pip install torch --torch-backend=auto
+# (or see pytorch.org) and then this file. The version below only checks it is recent enough.
+torch>=2.7
+
+# Evaluation helpers
+scikit-learn>=1.3
+
+# Visualization + interface
+matplotlib>=3.7
+streamlit>=1.30
+
+# Utilities
+tqdm>=4.65
+kaggle>=1.6            # download the dataset from the command line
+jupyter>=1.0           # optional: for EDA notebooks
